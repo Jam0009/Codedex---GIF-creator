@@ -1,0 +1,43 @@
+# --- ENTORNOS VIRTUALES ---
+venv/
+.venv/
+
+# --- ARCHIVOS DE CONFIGURACIÓN SENSIBLE ---
+.env
+*.key
+*.pem
+*.json
+
+# --- ARCHIVOS TEMPORALES DE PYTHON ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# --- ARCHIVOS DEL SISTEMA ---
+.DS_Store
+Thumbs.db
+
+# --- ARCHIVOS DE EDITOR / IDE ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- ARCHIVOS DE SALIDA (GIFs, imágenes generadas, etc.) ---
+judging_cat.gif
+*.gif
+*.mp4
+*.avi
+
+# --- CARPETAS DE RECURSOS LOCALES ---
+gato2/           # si no quieres subir tus imágenes al repo
+data/
+output/
+tmp/
+
+# --- DEPENDENCIAS ---
+# (usa requirements.txt en su lugar)
+*.egg-info/
+dist/
+build/
