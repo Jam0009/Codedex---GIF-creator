@@ -31,7 +31,6 @@ judging_cat.gif
 *.avi
 
 # --- CARPETAS DE RECURSOS LOCALES ---
-gato2/           # si no quieres subir tus imágenes al repo
 data/
 output/
 tmp/

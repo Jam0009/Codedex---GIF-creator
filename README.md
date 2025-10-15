@@ -1,5 +1,5 @@
 #GIF generator
 
 This project creates a GIF of a cat using local images.
-- Using imageio
+- Uses imageio
 - Combines images automatically 
